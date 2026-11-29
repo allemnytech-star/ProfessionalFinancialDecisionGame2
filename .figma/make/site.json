@@ -1,0 +1,10 @@
+{
+  "description": "Empowers growing businesses with a living financial model to visualize cash flow, simulate decisions, optimize outcomes, and learn from results.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

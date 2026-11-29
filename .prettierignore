@@ -1,0 +1,7 @@
+# Host-managed or non-source files: keep formatter off them
+.figma/
+plans/
+*.md
+vite.config.ts
+pnpm-lock.yaml
+dist/
